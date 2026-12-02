@@ -4,10 +4,10 @@
 
 Name:		libgit2
 Version:	1.9.7
-Release:	1
+Release:	2
 Source0: https://github.com/libgit2/libgit2/archive/v%{version}/%{name}-%{version}.tar.gz
 Summary: Git core methods provided as a re-entrant linkable library
-URL: https://libgit2.github.com
+URL: https://libgit2.org/
 License: GPLv2 with linking exception
 Group: System/Libraries
 BuildRequires: cmake
